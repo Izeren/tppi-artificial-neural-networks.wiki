@@ -1,1 +1,1 @@
-Welcome to the tppi-artificial-neural-networks wiki!
+* [Настройка окружения для Linux/OS X](environment)
